@@ -459,6 +459,16 @@
     ]
   },
   {
+    "id": 119,
+    "title": "Pascal's Triangle II",
+    "title_slug": "pascals-triangle-ii",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Dynamic Programming"
+    ]
+  },
+  {
     "id": 128,
     "title": "Longest Consecutive Sequence",
     "title_slug": "longest-consecutive-sequence",

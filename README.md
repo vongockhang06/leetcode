@@ -48,6 +48,7 @@
 | 0112 | [Path Sum](https://leetcode.com/problems/path-sum) | Easy | `Binary Tree` `Breadth-First Search` `Depth-First Search` `Tree` |
 | 0113 | [Path Sum II](https://leetcode.com/problems/path-sum-ii) | Medium | `Backtracking` `Binary Tree` `Depth-First Search` `Tree` |
 | 0118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle) | Easy | `Array` `Dynamic Programming` |
+| 0119 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii) | Easy | `Array` `Dynamic Programming` |
 | 0128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence) | Medium | `Array` `Hash Table` `Union-Find` |
 | 0135 | [Candy](https://leetcode.com/problems/candy) | Hard | `Array` `Greedy` |
 | 0141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle) | Easy | `Floyd's Cycle Finding Algorithm` `Hash Table` `Linked List` `Two Pointers` |
