@@ -683,6 +683,15 @@
     ]
   },
   {
+    "id": 193,
+    "title": "Valid Phone Numbers",
+    "title_slug": "valid-phone-numbers",
+    "difficulty": "Easy",
+    "skills": [
+      "Shell"
+    ]
+  },
+  {
     "id": 197,
     "title": "Rising Temperature",
     "title_slug": "rising-temperature",
