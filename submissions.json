@@ -1419,6 +1419,22 @@
     ]
   },
   {
+    "id": 1201,
+    "title": "Ugly Number III",
+    "title_slug": "ugly-number-iii",
+    "difficulty": "Medium",
+    "skills": [
+      "Binary Search",
+      "Combinatorics",
+      "Euclidean Algorithm",
+      "Greatest Common Divisor",
+      "Inclusion-Exclusion Principle",
+      "Least Common Multiple",
+      "Math",
+      "Number Theory"
+    ]
+  },
+  {
     "id": 1282,
     "title": "Group the People Given the Group Size They Belong To",
     "title_slug": "group-the-people-given-the-group-size-they-belong-to",
