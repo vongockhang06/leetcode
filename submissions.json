@@ -998,6 +998,17 @@
     ]
   },
   {
+    "id": 303,
+    "title": "Range Sum Query - Immutable",
+    "title_slug": "range-sum-query-immutable",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Design",
+      "Prefix Sum"
+    ]
+  },
+  {
     "id": 326,
     "title": "Power of Three",
     "title_slug": "power-of-three",
