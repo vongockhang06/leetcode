@@ -919,6 +919,15 @@
     ]
   },
   {
+    "id": 263,
+    "title": "Ugly Number",
+    "title_slug": "ugly-number",
+    "difficulty": "Easy",
+    "skills": [
+      "Math"
+    ]
+  },
+  {
     "id": 290,
     "title": "Word Pattern",
     "title_slug": "word-pattern",
