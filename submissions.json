@@ -962,6 +962,20 @@
     ]
   },
   {
+    "id": 292,
+    "title": "Nim Game",
+    "title_slug": "nim-game",
+    "difficulty": "Easy",
+    "skills": [
+      "Brainteaser",
+      "Game Theory",
+      "Impartial Game",
+      "Math",
+      "Minimax",
+      "Nim Game"
+    ]
+  },
+  {
     "id": 337,
     "title": "House Robber III",
     "title_slug": "house-robber-iii",
