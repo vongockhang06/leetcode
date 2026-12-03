@@ -942,6 +942,16 @@
     ]
   },
   {
+    "id": 278,
+    "title": "First Bad Version",
+    "title_slug": "first-bad-version",
+    "difficulty": "Easy",
+    "skills": [
+      "Binary Search",
+      "Interactive"
+    ]
+  },
+  {
     "id": 290,
     "title": "Word Pattern",
     "title_slug": "word-pattern",
