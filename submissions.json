@@ -998,6 +998,16 @@
     ]
   },
   {
+    "id": 326,
+    "title": "Power of Three",
+    "title_slug": "power-of-three",
+    "difficulty": "Easy",
+    "skills": [
+      "Math",
+      "Recursion"
+    ]
+  },
+  {
     "id": 337,
     "title": "House Robber III",
     "title_slug": "house-robber-iii",
