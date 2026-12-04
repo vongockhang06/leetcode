@@ -2290,5 +2290,14 @@
       "Prefix Sum",
       "Segment Tree"
     ]
+  },
+  {
+    "id": 4106,
+    "title": "Find Mismatched Segments Between Two Strings",
+    "title_slug": "find-mismatched-segments-between-two-strings",
+    "difficulty": "Medium",
+    "skills": [
+      "String"
+    ]
   }
 ]
