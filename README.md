@@ -104,6 +104,7 @@
 | 0337 | [House Robber III](https://leetcode.com/problems/house-robber-iii) | Medium | `Binary Tree` `DP on Trees` `Depth-First Search` `Dynamic Programming` `Tree` |
 | 0342 | [Power of Four](https://leetcode.com/problems/power-of-four) | Easy | `Bit Manipulation` `Math` `Recursion` |
 | 0345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string) | Easy | `String` `Two Pointers` |
+| 0349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays) | Easy | `Array` `Binary Search` `Hash Table` `Sorting` `Two Pointers` |
 | 0387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string) | Easy | `Counting` `Hash Table` `Queue` `String` |
 | 0404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves) | Easy | `Binary Tree` `Breadth-First Search` `Depth-First Search` `Tree` |
 | 0419 | [Battleships in a Board](https://leetcode.com/problems/battleships-in-a-board) | Medium | `Array` `Depth-First Search` `Matrix` |
