@@ -1032,6 +1032,17 @@
     ]
   },
   {
+    "id": 342,
+    "title": "Power of Four",
+    "title_slug": "power-of-four",
+    "difficulty": "Easy",
+    "skills": [
+      "Bit Manipulation",
+      "Math",
+      "Recursion"
+    ]
+  },
+  {
     "id": 345,
     "title": "Reverse Vowels of a String",
     "title_slug": "reverse-vowels-of-a-string",
