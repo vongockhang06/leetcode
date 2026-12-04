@@ -2299,5 +2299,12 @@
     "skills": [
       "String"
     ]
+  },
+  {
+    "id": 4111,
+    "title": "Count Consistent Subarrays I",
+    "title_slug": "count-consistent-subarrays-i",
+    "difficulty": "Easy",
+    "skills": []
   }
 ]
