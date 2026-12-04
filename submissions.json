@@ -1840,6 +1840,17 @@
     ]
   },
   {
+    "id": 2185,
+    "title": "Counting Words With a Given Prefix",
+    "title_slug": "counting-words-with-a-given-prefix",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "String",
+      "String Matching"
+    ]
+  },
+  {
     "id": 2206,
     "title": "Divide Array Into Equal Pairs",
     "title_slug": "divide-array-into-equal-pairs",
