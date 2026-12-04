@@ -1079,6 +1079,16 @@
     ]
   },
   {
+    "id": 367,
+    "title": "Valid Perfect Square",
+    "title_slug": "valid-perfect-square",
+    "difficulty": "Easy",
+    "skills": [
+      "Binary Search",
+      "Math"
+    ]
+  },
+  {
     "id": 387,
     "title": "First Unique Character in a String",
     "title_slug": "first-unique-character-in-a-string",
