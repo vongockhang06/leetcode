@@ -2308,6 +2308,13 @@
     "skills": []
   },
   {
+    "id": 4116,
+    "title": "Assign Umbrella on Rainy Days",
+    "title_slug": "assign-umbrella-on-rainy-days",
+    "difficulty": "Easy",
+    "skills": []
+  },
+  {
     "id": 4117,
     "title": "Minimum Range After Sum Operations",
     "title_slug": "minimum-range-after-sum-operations",
