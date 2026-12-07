@@ -2246,6 +2246,17 @@
     ]
   },
   {
+    "id": 3561,
+    "title": "Resulting String After Adjacent Removals",
+    "title_slug": "resulting-string-after-adjacent-removals",
+    "difficulty": "Medium",
+    "skills": [
+      "Simulation",
+      "Stack",
+      "String"
+    ]
+  },
+  {
     "id": 3637,
     "title": "Trionic Array I",
     "title_slug": "trionic-array-i",
