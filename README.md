@@ -52,6 +52,7 @@
 | 0111 | [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree) | Easy | `Binary Tree` `Breadth-First Search` `Depth-First Search` `Tree` |
 | 0112 | [Path Sum](https://leetcode.com/problems/path-sum) | Easy | `Binary Tree` `Breadth-First Search` `Depth-First Search` `Tree` |
 | 0113 | [Path Sum II](https://leetcode.com/problems/path-sum-ii) | Medium | `Backtracking` `Binary Tree` `Depth-First Search` `Tree` |
+| 0116 | [Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node) | Medium | `Binary Tree` `Breadth-First Search` `Depth-First Search` `Linked List` `Tree` |
 | 0118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle) | Easy | `Array` `Dynamic Programming` |
 | 0119 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii) | Easy | `Array` `Dynamic Programming` |
 | 0121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock) | Easy | `Array` `Dynamic Programming` |
