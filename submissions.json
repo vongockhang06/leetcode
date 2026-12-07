@@ -1139,6 +1139,18 @@
     ]
   },
   {
+    "id": 389,
+    "title": "Find the Difference",
+    "title_slug": "find-the-difference",
+    "difficulty": "Easy",
+    "skills": [
+      "Bit Manipulation",
+      "Hash Table",
+      "Sorting",
+      "String"
+    ]
+  },
+  {
     "id": 404,
     "title": "Sum of Left Leaves",
     "title_slug": "sum-of-left-leaves",
