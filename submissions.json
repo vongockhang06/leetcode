@@ -1847,6 +1847,17 @@
     ]
   },
   {
+    "id": 2086,
+    "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "title_slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+    "difficulty": "Medium",
+    "skills": [
+      "Dynamic Programming",
+      "Greedy",
+      "String"
+    ]
+  },
+  {
     "id": 2161,
     "title": "Partition Array According to Given Pivot",
     "title_slug": "partition-array-according-to-given-pivot",
