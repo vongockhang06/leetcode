@@ -540,6 +540,17 @@
     ]
   },
   {
+    "id": 129,
+    "title": "Sum Root to Leaf Numbers",
+    "title_slug": "sum-root-to-leaf-numbers",
+    "difficulty": "Medium",
+    "skills": [
+      "Binary Tree",
+      "Depth-First Search",
+      "Tree"
+    ]
+  },
+  {
     "id": 135,
     "title": "Candy",
     "title_slug": "candy",
