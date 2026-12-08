@@ -11,17 +11,15 @@
  */
 class Solution {
 public:
-    TreeNode* helper(const vector<int>&nums, int begin, int end){
-        if(begin>end) return NULL;
-        TreeNode *root = new TreeNode();
-        int mid=(begin+end)/2;
-        root->val=nums[mid];
-        root->left = helper(nums,begin,mid-1);
-        root->right = helper(nums,mid+1,end);
+    TreeNode* helper(vector<int>&nums, int left, int right){
+        if(left<0 || right>=nums.size() || left>right) return NULL;
+        int mid = left+(right-left)/2;
+        TreeNode*root = new TreeNode(nums[mid]);
+        root->left=helper(nums,left,mid-1);
+        root->right=helper(nums,mid+1,right);
         return root;
     }
     TreeNode* sortedArrayToBST(vector<int>& nums) {
-        TreeNode* root=helper(nums,0,nums.size()-1);
-        return root;
+        return helper(nums,0,nums.size()-1);
     }
 };
