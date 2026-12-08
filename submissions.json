@@ -1667,6 +1667,19 @@
     ]
   },
   {
+    "id": 897,
+    "title": "Increasing Order Search Tree",
+    "title_slug": "increasing-order-search-tree",
+    "difficulty": "Easy",
+    "skills": [
+      "Binary Search Tree",
+      "Binary Tree",
+      "Depth-First Search",
+      "Stack",
+      "Tree"
+    ]
+  },
+  {
     "id": 938,
     "title": "Range Sum of BST",
     "title_slug": "range-sum-of-bst",
