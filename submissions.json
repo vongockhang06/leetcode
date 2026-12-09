@@ -1277,6 +1277,17 @@
     ]
   },
   {
+    "id": 415,
+    "title": "Add Strings",
+    "title_slug": "add-strings",
+    "difficulty": "Easy",
+    "skills": [
+      "Math",
+      "Simulation",
+      "String"
+    ]
+  },
+  {
     "id": 419,
     "title": "Battleships in a Board",
     "title_slug": "battleships-in-a-board",
