@@ -180,6 +180,16 @@
     ]
   },
   {
+    "id": 24,
+    "title": "Swap Nodes in Pairs",
+    "title_slug": "swap-nodes-in-pairs",
+    "difficulty": "Medium",
+    "skills": [
+      "Linked List",
+      "Recursion"
+    ]
+  },
+  {
     "id": 35,
     "title": "Search Insert Position",
     "title_slug": "search-insert-position",
