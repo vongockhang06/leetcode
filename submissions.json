@@ -1760,6 +1760,18 @@
     ]
   },
   {
+    "id": 1161,
+    "title": "Maximum Level Sum of a Binary Tree",
+    "title_slug": "maximum-level-sum-of-a-binary-tree",
+    "difficulty": "Medium",
+    "skills": [
+      "Binary Tree",
+      "Breadth-First Search",
+      "Depth-First Search",
+      "Tree"
+    ]
+  },
+  {
     "id": 1201,
     "title": "Ugly Number III",
     "title_slug": "ugly-number-iii",
