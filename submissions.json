@@ -1319,6 +1319,16 @@
     ]
   },
   {
+    "id": 448,
+    "title": "Find All Numbers Disappeared in an Array",
+    "title_slug": "find-all-numbers-disappeared-in-an-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table"
+    ]
+  },
+  {
     "id": 463,
     "title": "Island Perimeter",
     "title_slug": "island-perimeter",
