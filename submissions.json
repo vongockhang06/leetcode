@@ -2006,6 +2006,16 @@
     ]
   },
   {
+    "id": 2256,
+    "title": "Minimum Average Difference",
+    "title_slug": "minimum-average-difference",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Prefix Sum"
+    ]
+  },
+  {
     "id": 2331,
     "title": "Evaluate Boolean Binary Tree",
     "title_slug": "evaluate-boolean-binary-tree",
