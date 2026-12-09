@@ -969,6 +969,20 @@
     ]
   },
   {
+    "id": 235,
+    "title": "Lowest Common Ancestor of a Binary Search Tree",
+    "title_slug": "lowest-common-ancestor-of-a-binary-search-tree",
+    "difficulty": "Medium",
+    "skills": [
+      "Binary Lifting",
+      "Binary Search Tree",
+      "Binary Tree",
+      "Depth-First Search",
+      "Lowest Common Ancestor",
+      "Tree"
+    ]
+  },
+  {
     "id": 239,
     "title": "Sliding Window Maximum",
     "title_slug": "sliding-window-maximum",
