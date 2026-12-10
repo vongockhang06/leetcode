@@ -1,25 +1,27 @@
 class Solution {
 public:
-    void swap(int& a, int& b) {
-        int temp = a;
-        a = b;
-        b = temp;
-    }
-    void permutation(vector<int>& nums, int left, vector<vector<int>>& result) {
-        if (left == nums.size()) {
-            result.push_back(nums);
+    void helper(vector<vector<int>>& res, vector<int>&temp, vector<int>&nums, vector<bool>& used){
+        if(temp.size()==nums.size()){
+            res.push_back(temp);
             return;
         }
-        for (int i = left; i < nums.size(); i++) {
-            swap(nums[left], nums[i]);
-            permutation(nums, left + 1, result);
-            swap(nums[left], nums[i]);
+        for(int i=0;i<nums.size();i++){
+            if(!used[i]){
+                used[i]=true;
+                temp.push_back(nums[i]);
+                helper(res,temp,nums,used);
+                used[i]=false;
+                temp.pop_back();
+            }
         }
-    }
-    vector<vector<int>> permute(vector<int>& nums) {
-        vector<vector<int>> result;
 
-        permutation(nums, 0, result);
-        return result;
+    }
+
+    vector<vector<int>> permute(vector<int>& nums) {
+        vector<vector<int>> res;
+        vector<int> temp;
+        vector<bool> used(nums.size(),false);
+        helper(res, temp,nums,used);
+        return res;    
     }
 };
