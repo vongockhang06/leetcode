@@ -2114,6 +2114,17 @@
     ]
   },
   {
+    "id": 2295,
+    "title": "Replace Elements in an Array",
+    "title_slug": "replace-elements-in-an-array",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Simulation"
+    ]
+  },
+  {
     "id": 2331,
     "title": "Evaluate Boolean Binary Tree",
     "title_slug": "evaluate-boolean-binary-tree",
