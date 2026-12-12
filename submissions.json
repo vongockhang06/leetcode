@@ -2540,6 +2540,18 @@
     ]
   },
   {
+    "id": 3732,
+    "title": "Maximum Product of Three Elements After One Replacement",
+    "title_slug": "maximum-product-of-three-elements-after-one-replacement",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Greedy",
+      "Math",
+      "Sorting"
+    ]
+  },
+  {
     "id": 3737,
     "title": "Count Subarrays With Majority Element I",
     "title_slug": "count-subarrays-with-majority-element-i",
