@@ -2079,6 +2079,17 @@
     ]
   },
   {
+    "id": 2088,
+    "title": "Count Fertile Pyramids in a Land",
+    "title_slug": "count-fertile-pyramids-in-a-land",
+    "difficulty": "Hard",
+    "skills": [
+      "Array",
+      "Dynamic Programming",
+      "Matrix"
+    ]
+  },
+  {
     "id": 2161,
     "title": "Partition Array According to Given Pivot",
     "title_slug": "partition-array-according-to-given-pivot",
