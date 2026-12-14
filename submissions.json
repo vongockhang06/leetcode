@@ -211,6 +211,15 @@
     ]
   },
   {
+    "id": 38,
+    "title": "Count and Say",
+    "title_slug": "count-and-say",
+    "difficulty": "Medium",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 39,
     "title": "Combination Sum",
     "title_slug": "combination-sum",
