@@ -1387,6 +1387,15 @@
     ]
   },
   {
+    "id": 492,
+    "title": "Construct the Rectangle",
+    "title_slug": "construct-the-rectangle",
+    "difficulty": "Easy",
+    "skills": [
+      "Math"
+    ]
+  },
+  {
     "id": 494,
     "title": "Target Sum",
     "title_slug": "target-sum",
