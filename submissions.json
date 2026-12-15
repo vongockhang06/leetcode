@@ -1439,6 +1439,15 @@
     ]
   },
   {
+    "id": 521,
+    "title": "Longest Uncommon Subsequence I",
+    "title_slug": "longest-uncommon-subsequence-i",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 530,
     "title": "Minimum Absolute Difference in BST",
     "title_slug": "minimum-absolute-difference-in-bst",
