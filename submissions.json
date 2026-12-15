@@ -1439,6 +1439,15 @@
     ]
   },
   {
+    "id": 520,
+    "title": "Detect Capital",
+    "title_slug": "detect-capital",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 521,
     "title": "Longest Uncommon Subsequence I",
     "title_slug": "longest-uncommon-subsequence-i",
