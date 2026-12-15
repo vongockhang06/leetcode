@@ -2077,6 +2077,18 @@
     ]
   },
   {
+    "id": 1992,
+    "title": "Find All Groups of Farmland",
+    "title_slug": "find-all-groups-of-farmland",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Breadth-First Search",
+      "Depth-First Search",
+      "Matrix"
+    ]
+  },
+  {
     "id": 2086,
     "title": "Minimum Number of Food Buckets to Feed the Hamsters",
     "title_slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
