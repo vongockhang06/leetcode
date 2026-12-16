@@ -2672,6 +2672,16 @@
     ]
   },
   {
+    "id": 3738,
+    "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+    "title_slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Dynamic Programming"
+    ]
+  },
+  {
     "id": 4106,
     "title": "Find Mismatched Segments Between Two Strings",
     "title_slug": "find-mismatched-segments-between-two-strings",
