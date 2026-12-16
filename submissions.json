@@ -1603,6 +1603,16 @@
     ]
   },
   {
+    "id": 575,
+    "title": "Distribute Candies",
+    "title_slug": "distribute-candies",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table"
+    ]
+  },
+  {
     "id": 577,
     "title": "Employee Bonus",
     "title_slug": "employee-bonus",
