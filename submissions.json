@@ -1671,6 +1671,19 @@
     ]
   },
   {
+    "id": 594,
+    "title": "Longest Harmonious Subsequence",
+    "title_slug": "longest-harmonious-subsequence",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Counting",
+      "Hash Table",
+      "Sliding Window",
+      "Sorting"
+    ]
+  },
+  {
     "id": 596,
     "title": "Classes With at Least 5 Students",
     "title_slug": "classes-with-at-least-5-students",
