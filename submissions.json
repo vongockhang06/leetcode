@@ -1558,6 +1558,18 @@
     ]
   },
   {
+    "id": 561,
+    "title": "Array Partition",
+    "title_slug": "array-partition",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Counting Sort",
+      "Greedy",
+      "Sorting"
+    ]
+  },
+  {
     "id": 563,
     "title": "Binary Tree Tilt",
     "title_slug": "binary-tree-tilt",
