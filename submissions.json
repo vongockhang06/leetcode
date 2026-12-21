@@ -1431,6 +1431,16 @@
     ]
   },
   {
+    "id": 495,
+    "title": "Teemo Attacking",
+    "title_slug": "teemo-attacking",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Simulation"
+    ]
+  },
+  {
     "id": 496,
     "title": "Next Greater Element I",
     "title_slug": "next-greater-element-i",
