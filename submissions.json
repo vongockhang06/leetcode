@@ -1455,6 +1455,16 @@
     ]
   },
   {
+    "id": 504,
+    "title": "Base 7",
+    "title_slug": "base-7",
+    "difficulty": "Easy",
+    "skills": [
+      "Math",
+      "String"
+    ]
+  },
+  {
     "id": 506,
     "title": "Relative Ranks",
     "title_slug": "relative-ranks",
