@@ -1443,6 +1443,17 @@
     ]
   },
   {
+    "id": 500,
+    "title": "Keyboard Row",
+    "title_slug": "keyboard-row",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 501,
     "title": "Find Mode in Binary Search Tree",
     "title_slug": "find-mode-in-binary-search-tree",
