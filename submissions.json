@@ -1455,6 +1455,15 @@
     ]
   },
   {
+    "id": 507,
+    "title": "Perfect Number",
+    "title_slug": "perfect-number",
+    "difficulty": "Easy",
+    "skills": [
+      "Math"
+    ]
+  },
+  {
     "id": 509,
     "title": "Fibonacci Number",
     "title_slug": "fibonacci-number",
