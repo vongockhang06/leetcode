@@ -1348,6 +1348,19 @@
     ]
   },
   {
+    "id": 455,
+    "title": "Assign Cookies",
+    "title_slug": "assign-cookies",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Greedy",
+      "Quicksort",
+      "Sorting",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 463,
     "title": "Island Perimeter",
     "title_slug": "island-perimeter",
