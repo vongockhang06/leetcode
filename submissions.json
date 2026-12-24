@@ -381,6 +381,17 @@
     ]
   },
   {
+    "id": 73,
+    "title": "Set Matrix Zeroes",
+    "title_slug": "set-matrix-zeroes",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Matrix"
+    ]
+  },
+  {
     "id": 74,
     "title": "Search a 2D Matrix",
     "title_slug": "search-a-2d-matrix",
