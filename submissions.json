@@ -719,6 +719,16 @@
     ]
   },
   {
+    "id": 152,
+    "title": "Maximum Product Subarray",
+    "title_slug": "maximum-product-subarray",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Dynamic Programming"
+    ]
+  },
+  {
     "id": 160,
     "title": "Intersection of Two Linked Lists",
     "title_slug": "intersection-of-two-linked-lists",
