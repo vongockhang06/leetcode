@@ -1916,6 +1916,17 @@
     ]
   },
   {
+    "id": 628,
+    "title": "Maximum Product of Three Numbers",
+    "title_slug": "maximum-product-of-three-numbers",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Math",
+      "Sorting"
+    ]
+  },
+  {
     "id": 637,
     "title": "Average of Levels in Binary Tree",
     "title_slug": "average-of-levels-in-binary-tree",
