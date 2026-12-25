@@ -1928,6 +1928,16 @@
     ]
   },
   {
+    "id": 643,
+    "title": "Maximum Average Subarray I",
+    "title_slug": "maximum-average-subarray-i",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Sliding Window"
+    ]
+  },
+  {
     "id": 650,
     "title": "2 Keys Keyboard",
     "title_slug": "2-keys-keyboard",
