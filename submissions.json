@@ -1997,6 +1997,16 @@
     ]
   },
   {
+    "id": 657,
+    "title": "Robot Return to Origin",
+    "title_slug": "robot-return-to-origin",
+    "difficulty": "Easy",
+    "skills": [
+      "Simulation",
+      "String"
+    ]
+  },
+  {
     "id": 671,
     "title": "Second Minimum Node In a Binary Tree",
     "title_slug": "second-minimum-node-in-a-binary-tree",
