@@ -392,6 +392,16 @@
     ]
   },
   {
+    "id": 71,
+    "title": "Simplify Path",
+    "title_slug": "simplify-path",
+    "difficulty": "Medium",
+    "skills": [
+      "Stack",
+      "String"
+    ]
+  },
+  {
     "id": 73,
     "title": "Set Matrix Zeroes",
     "title_slug": "set-matrix-zeroes",
