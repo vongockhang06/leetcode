@@ -2132,6 +2132,16 @@
     ]
   },
   {
+    "id": 724,
+    "title": "Find Pivot Index",
+    "title_slug": "find-pivot-index",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Prefix Sum"
+    ]
+  },
+  {
     "id": 728,
     "title": "Self Dividing Numbers",
     "title_slug": "self-dividing-numbers",
