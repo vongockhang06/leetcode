@@ -2543,6 +2543,18 @@
     ]
   },
   {
+    "id": 2053,
+    "title": "Kth Distinct String in an Array",
+    "title_slug": "kth-distinct-string-in-an-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Counting",
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 2086,
     "title": "Minimum Number of Food Buckets to Feed the Hamsters",
     "title_slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
