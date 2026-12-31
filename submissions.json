@@ -2220,6 +2220,16 @@
     ]
   },
   {
+    "id": 747,
+    "title": "Largest Number At Least Twice of Others",
+    "title_slug": "largest-number-at-least-twice-of-others",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Sorting"
+    ]
+  },
+  {
     "id": 762,
     "title": "Prime Number of Set Bits in Binary Representation",
     "title_slug": "prime-number-of-set-bits-in-binary-representation",
