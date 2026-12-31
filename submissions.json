@@ -2210,6 +2210,16 @@
     ]
   },
   {
+    "id": 744,
+    "title": "Find Smallest Letter Greater Than Target",
+    "title_slug": "find-smallest-letter-greater-than-target",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  {
     "id": 746,
     "title": "Min Cost Climbing Stairs",
     "title_slug": "min-cost-climbing-stairs",
