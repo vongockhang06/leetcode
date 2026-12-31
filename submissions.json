@@ -2120,6 +2120,16 @@
     ]
   },
   {
+    "id": 696,
+    "title": "Count Binary Substrings",
+    "title_slug": "count-binary-substrings",
+    "difficulty": "Easy",
+    "skills": [
+      "String",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 697,
     "title": "Degree of an Array",
     "title_slug": "degree-of-an-array",
